@@ -18,6 +18,8 @@
 
 5./DEBUG:FASTLINK
 
+    项目->属性->配置属性->链接器->调试        添加 “/debug: full”链接器开关或者启用下面属性页中的“Generate Full program Database File”配置来选择退出此行为
+
 [VS2015 Update 1 的/DEBUG:FASTLINK选项介绍](https://blogs.msdn.microsoft.com/c/2015/10/30/vs2015-update-1-debugfastlink/)
 
 [/Debug: fastlink使VS”15”中C++的生成周期更快](https://blogs.msdn.microsoft.com/c/2016/12/12/debug-fastlink%E4%BD%BFvs15%E4%B8%ADc%E7%9A%84%E7%94%9F%E6%88%90%E5%91%A8%E6%9C%9F%E6%9B%B4%E5%BF%AB/)
